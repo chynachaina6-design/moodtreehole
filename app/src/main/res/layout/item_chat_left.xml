@@ -1,0 +1,83 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:clipToPadding="false"
+    android:orientation="horizontal"
+    android:paddingHorizontal="12dp"
+    android:paddingVertical="8dp">
+
+    <!-- AI 头像 (圆角矩形，更具辨识度) -->
+    <androidx.cardview.widget.CardView
+        android:layout_width="48dp"
+        android:layout_height="48dp"
+        app:cardBackgroundColor="#F5F5F5"
+        app:cardCornerRadius="12dp"
+        app:cardElevation="2dp">
+
+        <ImageView
+            android:id="@+id/iv_ai_avatar"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:scaleType="centerCrop"
+            android:src="@android:drawable/ic_btn_speak_now" />
+    </androidx.cardview.widget.CardView>
+
+    <!-- 气泡容器 -->
+    <LinearLayout
+        android:id="@+id/layout_bubble"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="10dp"
+        android:layout_weight="0.8"
+        android:orientation="vertical">
+
+        <!-- 角色名字 (仅 AI 显示) -->
+        <TextView
+            android:id="@+id/tv_char_name"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="4dp"
+            android:layout_marginStart="4dp"
+            android:text="Character Name"
+            android:textColor="#757575"
+            android:textSize="12sp"
+            android:visibility="gone" />
+
+        <!--
+            消息内容
+            关键修复：移除 inputType，保留 textIsSelectable
+        -->
+        <TextView
+            android:id="@+id/tv_content"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:background="@drawable/bg_bubble_left"
+            android:lineSpacingExtra="5dp"
+            android:paddingHorizontal="14dp"
+            android:paddingVertical="12dp"
+            android:text="AI Reply Content..."
+            android:textColor="#212121"
+            android:textIsSelectable="true"
+            android:textSize="16sp" />
+
+        <!-- 幽灵状态图标 -->
+        <ImageView
+            android:id="@+id/iv_hidden_state"
+            android:layout_width="14dp"
+            android:layout_height="14dp"
+            android:layout_marginTop="4dp"
+            android:alpha="0.4"
+            android:src="@android:drawable/ic_menu_view"
+            android:visibility="gone" />
+
+    </LinearLayout>
+
+    <!-- 右侧弹性占位 -->
+    <View
+        android:layout_width="0dp"
+        android:layout_height="1dp"
+        android:layout_weight="0.2" />
+
+</LinearLayout>

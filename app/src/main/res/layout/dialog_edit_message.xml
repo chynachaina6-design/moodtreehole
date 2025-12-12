@@ -1,0 +1,58 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="vertical"
+    android:paddingStart="24dp"
+    android:paddingTop="20dp"
+    android:paddingEnd="24dp"
+    android:paddingBottom="10dp">
+
+    <!-- 外层布局：负责圆角边框、悬浮标签效果 -->
+    <com.google.android.material.textfield.TextInputLayout
+        android:id="@+id/input_layout_edit"
+        style="@style/Widget.MaterialComponents.TextInputLayout.OutlinedBox"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="消息内容"
+        app:boxCornerRadiusBottomEnd="12dp"
+        app:boxCornerRadiusBottomStart="12dp"
+        app:boxCornerRadiusTopEnd="12dp"
+        app:boxCornerRadiusTopStart="12dp"
+        app:boxStrokeColor="@color/purple_500"
+        app:boxStrokeWidth="2dp"
+        app:endIconMode="clear_text">
+
+        <!--
+            输入核心：
+            1. inputType="textMultiLine": 允许无限换行
+            2. maxLines="15": 超过15行高度后，内部自动出现滚动条，不会撑爆屏幕
+            3. minLines="5": 保证至少有5行的高度，方便编辑
+        -->
+        <com.google.android.material.textfield.TextInputEditText
+            android:id="@+id/et_edit_content"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:background="@null"
+            android:gravity="top|start"
+            android:inputType="textMultiLine|textCapSentences"
+            android:lineSpacingExtra="4dp"
+            android:maxLines="15"
+            android:minLines="5"
+            android:scrollbars="vertical"
+            android:textColor="#000000"
+            android:textSize="16sp" />
+
+    </com.google.android.material.textfield.TextInputLayout>
+
+    <!-- 底部提示 -->
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="8dp"
+        android:text="💡 修改将直接同步至数据库，并影响后续生成的上下文。"
+        android:textColor="#757575"
+        android:textSize="12sp" />
+
+</LinearLayout>

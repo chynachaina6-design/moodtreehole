@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<shape xmlns:android="http://schemas.android.com/apk/res/android">
+    <!-- 气泡颜色：使用 Indigo 色系，看起来专业且舒适 -->
+    <solid android:color="#5C6BC0" />
+
+    <!-- 圆角设置：左上、左下、右下为圆角，右上角稍微尖一点，指向头像 -->
+    <corners
+        android:topLeftRadius="16dp"
+        android:bottomLeftRadius="16dp"
+        android:bottomRightRadius="16dp"
+        android:topRightRadius="4dp" />
+</shape>

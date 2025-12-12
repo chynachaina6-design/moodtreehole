@@ -1,0 +1,57 @@
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <!-- 核心修改：Parent 改为 Light，强制亮色模式，解决黑夜模式看不清的问题 -->
+    <style name="Theme.MoodTreeHole" parent="Theme.MaterialComponents.Light.NoActionBar">
+
+        <!-- ==================== 颜色设置 (保持不变) ==================== -->
+        <item name="colorPrimary">@color/colorPrimary</item>
+        <item name="colorPrimaryVariant">@color/colorPrimaryVariant</item>
+        <item name="colorOnPrimary">@color/colorOnPrimary</item>
+        <item name="colorSecondary">@color/colorSecondary</item>
+        <item name="colorSecondaryVariant">@color/colorSecondary</item>
+        <item name="colorOnSecondary">@color/black</item>
+
+        <!-- ==================== 状态栏设置 (已修改) ==================== -->
+        <!-- 修改1：背景色改为白色 -->
+        <item name="android:statusBarColor">#F5F5F7</item>
+        <!-- 修改2：图标颜色改为黑色 (true)，否则白底白字看不见 -->
+        <item name="android:windowLightStatusBar">true</item>
+
+        <!-- ==================== 黑夜模式修复关键点 (保持不变) ==================== -->
+        <!-- 强制窗口背景为浅色 -->
+        <item name="android:windowBackground">@color/bg_screen</item>
+
+        <!-- 强制默认字体颜色为深色 -->
+        <item name="android:textColor">@color/text_primary</item>
+        <item name="android:textColorPrimary">@color/text_primary</item>
+        <item name="android:textColorSecondary">@color/text_secondary</item>
+        <item name="android:editTextColor">@color/black</item>
+
+        <!-- 禁用系统强制黑夜模式 -->
+        <item name="android:forceDarkAllowed" tools:targetApi="q">false</item>
+
+        <!-- 强制 Dialog (弹窗) 使用亮色主题 -->
+        <item name="android:dialogTheme">@style/Theme.MoodTreeHole.Dialog</item>
+        <item name="android:alertDialogTheme">@style/Theme.MoodTreeHole.Dialog</item>
+
+        <!-- 保持原来的设置 -->
+        <item name="android:textAllCaps">false</item>
+    </style>
+
+    <!-- ==================== 你保留的样式 (保持不变) ==================== -->
+    <!-- 自定义 Outlined Button 样式 -->
+    <style name="App.Button.Outlined" parent="Widget.MaterialComponents.Button.OutlinedButton">
+        <item name="android:textColor">@color/colorPrimary</item>
+        <item name="strokeColor">@color/colorPrimary</item>
+        <item name="backgroundTint">@android:color/transparent</item>
+        <item name="rippleColor">@color/colorSecondary</item>
+    </style>
+
+    <!-- ==================== 新增：弹窗专用样式 (保持不变) ==================== -->
+    <!-- 确保弹窗在黑夜模式下也是白底黑字 -->
+    <style name="Theme.MoodTreeHole.Dialog" parent="Theme.MaterialComponents.Light.Dialog.Alert">
+        <item name="android:background">@color/white</item>
+        <item name="android:windowBackground">@color/white</item>
+        <item name="android:textColor">@color/text_primary</item>
+        <item name="colorPrimary">@color/colorPrimary</item>
+    </style>
+</resources>

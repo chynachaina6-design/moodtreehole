@@ -1,0 +1,59 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.cardview.widget.CardView
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:layout_marginHorizontal="4dp"
+    android:layout_marginVertical="6dp"
+    app:cardCornerRadius="8dp"
+    app:cardElevation="2dp"
+    app:cardBackgroundColor="?android:attr/colorBackgroundFloating">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:gravity="top"
+        android:padding="8dp">
+
+        <!--
+           优化后的输入框
+           1. background="@null": 去掉下划线，让卡片本身作为背景
+           2. textColor: 移除硬编码，适配深色模式
+        -->
+        <EditText
+            android:id="@+id/et_greeting_content"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:background="@null"
+            android:hint="输入开局语 (支持多行排版)..."
+            android:inputType="textMultiLine|textCapSentences"
+            android:minLines="3"
+            android:gravity="top|start"
+            android:padding="8dp"
+            android:textSize="15sp"
+            android:lineSpacingExtra="4dp"
+            android:textColor="?android:attr/textColorPrimary"
+            android:textColorHint="?android:attr/textColorHint" />
+
+        <!--
+           优化后的删除按钮
+           1. layout_gravity="center_vertical": 按钮垂直居中，更美观
+           2. background: 圆形波纹点击效果
+        -->
+        <ImageButton
+            android:id="@+id/btn_delete_greeting"
+            android:layout_width="40dp"
+            android:layout_height="40dp"
+            android:layout_marginStart="4dp"
+            android:layout_gravity="center_vertical"
+            android:background="?attr/selectableItemBackgroundBorderless"
+            android:src="@android:drawable/ic_menu_delete"
+            android:contentDescription="删除此条开局语"
+            app:tint="#F44336" />
+
+    </LinearLayout>
+
+</androidx.cardview.widget.CardView>

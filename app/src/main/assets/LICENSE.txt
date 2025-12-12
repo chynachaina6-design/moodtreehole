@@ -1,0 +1,27 @@
+Copyright 2025 chynachaina
+
+This work is licensed under the Creative Commons Attribution-NonCommercial-NoDerivatives 4.0 International License.
+To view a copy of this license, visit http://creativecommons.org/licenses/by-nc-nd/4.0/ or send a letter to Creative Commons, PO Box 1866, Mountain View, CA 94042, USA.
+
+--------------------------------------------------------------------------------
+
+TERMS AND CONDITIONS
+
+1. Attribution (BY): You must give appropriate credit, provide a link to the license, and indicate if changes were made. You may do so in any reasonable manner, but not in any way that suggests the licensor endorses you or your use.
+
+2. NonCommercial (NC): You may not use the material for commercial purposes.
+
+3. NoDerivatives (ND): If you remix, transform, or build upon the material, you may not distribute the modified material.
+
+--------------------------------------------------------------------------------
+
+DISCLAIMER (免责声明)
+
+1. The software/code is provided "AS IS", without warranty of any kind, express or implied, including but not limited to the warranties of merchantability, fitness for a particular purpose and non-infringement. 
+   (本软件/代码按“原样”提供，不提供任何形式的明示或暗示担保。)
+
+2. In no event shall the authors or copyright holders be liable for any claim, damages or other liability, whether in an action of contract, tort or otherwise, arising from, out of or in connection with the software or the use or other dealings in the software.
+   (在任何情况下，作者或版权持有人均不对因本软件或本软件的使用而引起的任何索赔、损害或其他责任承担责任。)
+
+3. This project is strictly prohibited for use in any illegal activities or violations of local laws. The author assumes no responsibility for any legal consequences resulting from the user's illegal use of this project.
+   (严禁将本项目用于任何非法活动。作者不对用户非法使用本项目导致的任何法律后果承担责任。)

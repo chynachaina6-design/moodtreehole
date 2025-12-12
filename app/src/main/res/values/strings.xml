@@ -1,0 +1,29 @@
+<resources>
+    <string name="app_name">情绪树洞</string>
+
+    <!-- 主页 -->
+    <string name="main_title">你好，今天心情怎么样？</string>
+    <string name="btn_write_diary">记录此刻心情</string>
+    <string name="btn_view_history">查看心路历程</string>
+    <string name="btn_settings">设置 AI 接口</string>
+
+    <!-- 写日记页 -->
+    <string name="title_write">倾诉树洞</string>
+    <string name="hint_input">在这里写下你的烦恼或快乐，AI 会给你温暖的回应...</string>
+    <string name="btn_analyze">分析并治愈我</string>
+    <string name="result_mood">情绪分析：</string>
+    <string name="result_suggestion">治愈建议：</string>
+    <string name="analyzing">AI 正在思考中...</string>
+
+    <!-- 历史页 -->
+    <string name="title_history">情绪足迹</string>
+    <string name="no_data">还没有记录哦，快去写一篇吧！</string>
+
+    <!-- 设置页 -->
+    <string name="title_settings">AI 配置</string>
+    <string name="hint_api_url">API 地址 (例如 DeepSeek/Gemini 反代)</string>
+    <string name="hint_api_key">API Key</string>
+    <string name="btn_save_settings">保存配置</string>
+    <string name="settings_saved">配置已保存</string>
+    <string name="dialog_edit_title">编辑日记</string>
+</resources>

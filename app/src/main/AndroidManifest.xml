@@ -1,0 +1,59 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools">
+
+    <!-- 网络通信 -->
+    <uses-permission android:name="android.permission.INTERNET" />
+    <uses-permission android:name="android.permission.ACCESS_NETWORK_STATE" />
+
+    <!-- 存储权限 (用于读取头像) -->
+    <uses-permission android:name="android.permission.READ_EXTERNAL_STORAGE" />
+    <!-- Android 13+ 需要 -->
+    <uses-permission android:name="android.permission.READ_MEDIA_IMAGES" />
+
+    <application
+        android:allowBackup="true"
+        android:dataExtractionRules="@xml/data_extraction_rules"
+        android:fullBackupContent="@xml/backup_rules"
+        android:icon="@mipmap/ic_launcher"
+        android:label="@string/app_name"
+        android:roundIcon="@mipmap/ic_launcher_round"
+        android:supportsRtl="true"
+        android:theme="@style/Theme.MoodTreeHole"
+        tools:targetApi="31">
+
+        <!-- 1. 主页 (入口) -->
+        <activity
+            android:name=".MainActivity"
+            android:exported="true">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity>
+
+        <!-- 2. 聊天核心 (设置 adjustResize 避免键盘遮挡) -->
+        <activity
+            android:name=".ChatActivity"
+            android:windowSoftInputMode="adjustResize" />
+
+        <!-- 3. 设置 -->
+        <activity android:name=".SettingsActivity" />
+
+        <!-- 4. 世界书管理 -->
+        <activity android:name=".WorldBookActivity" />
+
+        <!-- 5. 词条管理 -->
+        <activity android:name=".WorldEntryActivity" />
+
+        <!-- 6. 身份管理 (之前可能没注册导致崩溃) -->
+        <activity android:name=".UserPersonaActivity" />
+
+        <!-- 7. 正则脚本管理 -->
+        <activity
+            android:name=".RegexScriptActivity"
+            android:windowSoftInputMode="adjustResize" />
+
+    </application>
+
+</manifest>
